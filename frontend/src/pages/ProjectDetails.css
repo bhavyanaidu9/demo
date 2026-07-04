@@ -1,0 +1,746 @@
+/* ProjectDetails CSS */
+
+.pd-page {
+  padding-top: 100px;
+  padding-bottom: 80px;
+  background: var(--bc-bg-primary);
+  min-height: 100vh;
+}
+
+.pd-header {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  border-bottom: 1px solid var(--bc-border);
+  padding-bottom: 24px;
+}
+
+.pd-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.pd-project-type {
+  background: var(--bc-bg-tertiary);
+  color: var(--bc-primary-light);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: var(--bc-radius-sm);
+  letter-spacing: 0.05em;
+}
+
+.pd-status-badge {
+  text-transform: capitalize;
+}
+
+.badge-open {
+  background: rgba(59, 130, 246, 0.1);
+  color: #3b82f6;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.badge-quoted {
+  background: rgba(139, 92, 246, 0.1);
+  color: #8b5cf6;
+  border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+.badge-hired {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.badge-in_progress {
+  background: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.badge-completed {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.pd-title {
+  font-size: 2.2rem;
+  color: var(--bc-text-primary);
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.pd-desc-text {
+  color: var(--bc-text-secondary);
+  font-size: 1.05rem;
+  max-width: 800px;
+  margin-bottom: 20px;
+}
+
+.pd-details-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  font-size: 0.95rem;
+  color: var(--bc-text-secondary);
+}
+
+.complete-project-btn {
+  background: var(--bc-gradient-accent) !important;
+  color: var(--bc-primary) !important;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(244, 163, 0, 0.2);
+}
+
+.complete-project-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(244, 163, 0, 0.3);
+}
+
+/* Prehire Layout */
+.pd-prehire-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.pd-section {
+  background: var(--bc-bg-secondary);
+  border: 1px solid var(--bc-border);
+  border-radius: var(--bc-radius-lg);
+  padding: 30px;
+  box-shadow: var(--bc-shadow-sm);
+}
+
+.pd-section-title {
+  font-size: 1.4rem;
+  color: var(--bc-text-primary);
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.pd-section-subtitle {
+  color: var(--bc-text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+/* Recommended Builders Grid */
+.pd-recs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.pd-rec-card {
+  padding: 24px;
+  border-radius: var(--bc-radius-md);
+  background: var(--bc-bg-tertiary);
+  border: 1px solid var(--bc-border);
+  transition: all var(--bc-transition-base);
+}
+
+.pd-rec-card:hover {
+  border-color: var(--bc-accent);
+  box-shadow: var(--bc-shadow-md);
+}
+
+.pd-rec-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.pd-rec-thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--bc-radius-sm);
+  object-fit: cover;
+}
+
+.pd-rec-thumb-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bc-border);
+  font-size: 1.5rem;
+}
+
+.pd-rec-name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--bc-text-primary);
+  margin: 0;
+  cursor: pointer;
+}
+
+.pd-rec-name:hover {
+  color: var(--bc-accent);
+}
+
+.pd-rec-stars {
+  font-size: 0.85rem;
+  color: var(--bc-text-secondary);
+  margin-top: 2px;
+}
+
+.pd-rec-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: rgba(244, 163, 0, 0.1);
+  color: var(--bc-accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--bc-radius-sm);
+}
+
+.pd-rec-matching {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  background: var(--bc-bg-primary);
+  padding: 8px 12px;
+  border-radius: var(--bc-radius-sm);
+}
+
+.pd-rec-matching-bar {
+  flex: 1;
+  height: 6px;
+  background: var(--bc-border);
+  border-radius: var(--bc-radius-full);
+  overflow: hidden;
+}
+
+.pd-rec-matching-fill {
+  height: 100%;
+  background: var(--bc-gradient-accent);
+  border-radius: var(--bc-radius-full);
+}
+
+.pd-rec-matching-score {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--bc-accent);
+}
+
+.pd-rec-btn {
+  width: 100%;
+}
+
+/* Quote Comparison Table */
+.pd-comparison-table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--bc-radius-md);
+  border: 1px solid var(--bc-border);
+}
+
+.pd-comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+  background: var(--bc-bg-secondary);
+}
+
+.pd-comparison-table th {
+  background: var(--bc-bg-tertiary);
+  color: var(--bc-text-primary);
+  font-weight: 600;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--bc-border);
+}
+
+.pd-comparison-table td {
+  padding: 20px;
+  border-bottom: 1px solid var(--bc-border);
+  vertical-align: middle;
+}
+
+.pd-comparison-table tr:hover {
+  background: var(--bc-bg-primary);
+}
+
+.pd-table-builder {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pd-table-builder-name {
+  font-weight: 600;
+  color: var(--bc-text-primary);
+}
+
+.pd-table-builder-stars {
+  font-size: 0.85rem;
+  color: var(--bc-accent);
+  font-weight: 600;
+}
+
+.pd-table-cost {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--bc-text-primary);
+}
+
+.pd-table-notes {
+  max-width: 250px;
+  font-size: 0.85rem;
+  color: var(--bc-text-secondary);
+}
+
+.budget-flag {
+  display: inline-flex;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: var(--bc-radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.flag-within-typical-range {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--bc-success);
+}
+
+.flag-above-typical-range {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--bc-danger);
+}
+
+.flag-below-typical-range {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--bc-info);
+}
+
+/* Post-Hire Tabs Dashboard */
+.pd-tab-navigation {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--bc-border);
+  padding-bottom: 8px;
+}
+
+.pd-tab-btn {
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  background: transparent;
+  color: var(--bc-text-secondary);
+  cursor: pointer;
+  border-radius: var(--bc-radius-md);
+  transition: all var(--bc-transition-fast);
+}
+
+.pd-tab-btn:hover {
+  color: var(--bc-text-primary);
+  background: var(--bc-bg-tertiary);
+}
+
+.pd-tab-btn.active {
+  color: var(--bc-text-primary);
+  background: var(--bc-primary-light);
+  color: white;
+}
+
+.pd-tab-content {
+  padding: 30px;
+  background: var(--bc-bg-secondary);
+  border: 1px solid var(--bc-border);
+  border-radius: var(--bc-radius-lg);
+  box-shadow: var(--bc-shadow-md);
+}
+
+.pd-tab-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--bc-border);
+  padding-bottom: 16px;
+}
+
+.pd-tab-title {
+  font-size: 1.3rem;
+  color: var(--bc-text-primary);
+  font-weight: 700;
+  margin: 0;
+}
+
+.pd-tab-desc {
+  color: var(--bc-text-secondary);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+/* TAB 1: Milestones checklist */
+.pd-milestone-form, .pd-doc-upload-form, .pd-payment-form, .pd-review-form {
+  background: var(--bc-bg-tertiary);
+  border: 1px solid var(--bc-border);
+  padding: 20px;
+  border-radius: var(--bc-radius-md);
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 600px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--bc-text-primary);
+}
+
+.form-group input, .form-group textarea, .form-group select {
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  border: 1px solid var(--bc-border);
+  border-radius: var(--bc-radius-sm);
+  background: var(--bc-bg-secondary);
+  color: var(--bc-text-primary);
+  outline: none;
+  font-family: inherit;
+}
+
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+  border-color: var(--bc-primary-light);
+}
+
+.pd-milestone-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pd-milestone-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--bc-bg-tertiary);
+  border-radius: var(--bc-radius-md);
+  border: 1px solid var(--bc-border);
+  transition: all var(--bc-transition-fast);
+}
+
+.pd-milestone-card:hover {
+  border-color: var(--bc-border-active);
+}
+
+.pd-milestone-card.done {
+  opacity: 0.85;
+}
+
+.pd-milestone-check-col input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: var(--bc-accent);
+}
+
+.pd-milestone-info {
+  flex: 1;
+}
+
+.pd-milestone-card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--bc-text-primary);
+  margin: 0;
+}
+
+.pd-milestone-card.done .pd-milestone-card-title {
+  text-decoration: line-through;
+  color: var(--bc-text-secondary);
+}
+
+.pd-milestone-card-desc {
+  font-size: 0.85rem;
+  color: var(--bc-text-secondary);
+  margin-top: 4px;
+}
+
+.pd-milestone-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 0.75rem;
+  color: var(--bc-text-muted);
+  margin-top: 8px;
+  align-items: center;
+}
+
+.pd-completed-badge {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--bc-success);
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.pd-milestone-delete {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  opacity: 0.5;
+  transition: opacity var(--bc-transition-fast);
+}
+
+.pd-milestone-delete:hover {
+  opacity: 1;
+}
+
+/* Review Box */
+.pd-review-box {
+  margin-top: 40px;
+  border-top: 1px solid var(--bc-border);
+  padding-top: 30px;
+}
+
+.pd-review-box h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.pd-review-success {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--bc-success);
+  padding: 16px;
+  border-radius: var(--bc-radius-sm);
+  font-weight: 600;
+  margin-top: 16px;
+}
+
+/* TAB 2: Documents */
+.pd-doc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.pd-doc-card {
+  padding: 16px;
+  background: var(--bc-bg-tertiary);
+  border: 1px solid var(--bc-border);
+  border-radius: var(--bc-radius-md);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+}
+
+.pd-doc-icon {
+  font-size: 1.8rem;
+}
+
+.pd-doc-details {
+  flex: 1;
+  overflow: hidden;
+}
+
+.pd-doc-type-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--bc-primary-light);
+  letter-spacing: 0.05em;
+}
+
+.pd-doc-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--bc-text-primary);
+  margin: 2px 0 4px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pd-doc-meta {
+  font-size: 0.75rem;
+  color: var(--bc-text-muted);
+  display: block;
+}
+
+.pd-doc-download {
+  flex-shrink: 0;
+}
+
+/* TAB 3: Messages */
+.pd-chat-container {
+  height: 400px;
+  overflow-y: auto;
+  border: 1px solid var(--bc-border);
+  border-radius: var(--bc-radius-md);
+  background: var(--bc-bg-tertiary);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.pd-chat-empty {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bc-text-secondary);
+  font-size: 0.9rem;
+}
+
+.pd-chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pd-chat-bubble-wrapper {
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+}
+
+.pd-chat-bubble-wrapper.chat-me {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.pd-chat-bubble-wrapper.chat-other {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.pd-chat-bubble-meta {
+  font-size: 0.75rem;
+  color: var(--bc-text-muted);
+  margin-bottom: 4px;
+}
+
+.pd-chat-bubble {
+  padding: 12px 16px;
+  border-radius: var(--bc-radius-md);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.chat-me .pd-chat-bubble {
+  background: var(--bc-primary-light);
+  color: white;
+  border-bottom-right-radius: 0;
+}
+
+.chat-other .pd-chat-bubble {
+  background: var(--bc-bg-secondary);
+  color: var(--bc-text-primary);
+  border: 1px solid var(--bc-border);
+  border-bottom-left-radius: 0;
+}
+
+.pd-chat-input-row {
+  display: flex;
+  gap: 12px;
+}
+
+.pd-chat-input-row input {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  border: 1px solid var(--bc-border);
+  border-radius: var(--bc-radius-full);
+  background: var(--bc-bg-tertiary);
+  color: var(--bc-text-primary);
+  outline: none;
+}
+
+.pd-chat-input-row input:focus {
+  border-color: var(--bc-primary-light);
+  background: var(--bc-bg-secondary);
+}
+
+/* TAB 4: Payments */
+.pd-payments-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--bc-border);
+  border-radius: var(--bc-radius-md);
+}
+
+.pd-payments-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.pd-payments-table th {
+  background: var(--bc-bg-tertiary);
+  color: var(--bc-text-primary);
+  font-weight: 600;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--bc-border);
+}
+
+.pd-payments-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--bc-border);
+}
+
+.pd-payment-date {
+  font-size: 0.8rem;
+  color: var(--bc-text-secondary);
+}
+
+.pd-sub-heading {
+  font-size: 1.1rem;
+  color: var(--bc-text-primary);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.pd-loading-container, .pd-error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  gap: 16px;
+}
+
+.pd-spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid var(--bc-border);
+  border-top-color: var(--bc-primary-light);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.pd-sub-loading {
+  text-align: center;
+  color: var(--bc-text-secondary);
+  padding: 30px;
+}

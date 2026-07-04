@@ -1,0 +1,318 @@
+/* ── Builder Profile Edit Page ── */
+
+.builder-edit-page {
+  padding-top: 100px;
+  padding-bottom: 60px;
+  min-height: 100vh;
+}
+
+.edit-header {
+  margin-bottom: 40px;
+}
+
+.edit-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  background: var(--bc-gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.edit-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.form-section, .portfolio-section {
+  padding: 30px;
+  border-radius: var(--bc-radius-lg);
+  border: 1px solid var(--bc-glass-border);
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: var(--bc-text-primary);
+  border-bottom: 1px solid var(--bc-border);
+  padding-bottom: 12px;
+}
+
+/* ── Form Controls ── */
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--bc-text-secondary);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--bc-glass-border);
+  border-radius: var(--bc-radius-md);
+  padding: 12px 16px;
+  color: var(--bc-text-primary);
+  font-family: var(--bc-font-sans);
+  font-size: 0.95rem;
+  transition: all var(--bc-transition-fast);
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--bc-primary-light);
+  background: rgba(108, 60, 233, 0.05);
+  box-shadow: 0 0 10px rgba(108, 60, 233, 0.2);
+}
+
+.form-group select option {
+  background: var(--bc-bg-secondary);
+  color: var(--bc-text-primary);
+}
+
+/* ── Service Area Tag Chips ── */
+.tag-adder {
+  display: flex;
+  gap: 10px;
+}
+
+.tag-adder input {
+  flex: 1;
+}
+
+.tag-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+  min-height: 38px;
+  align-items: center;
+}
+
+.tag-chip {
+  background: rgba(108, 60, 233, 0.15);
+  color: var(--bc-primary-light);
+  border: 1px solid rgba(108, 60, 233, 0.25);
+  border-radius: var(--bc-radius-full);
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tag-remove {
+  background: transparent;
+  border: none;
+  color: var(--bc-text-muted);
+  cursor: pointer;
+  font-size: 1.1rem;
+  line-height: 1;
+  padding: 0;
+  transition: color var(--bc-transition-fast);
+}
+
+.tag-remove:hover {
+  color: var(--bc-danger);
+}
+
+/* ── Banner Alerts ── */
+.message-banner {
+  padding: 16px 20px;
+  border-radius: var(--bc-radius-md);
+  margin-bottom: 30px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.message-banner.success {
+  background: rgba(16, 185, 129, 0.15);
+  color: var(--bc-success);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.message-banner.error {
+  background: rgba(239, 68, 68, 0.15);
+  color: var(--bc-danger);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+/* ── Actions ── */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+/* ── Portfolio Management ── */
+.current-portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+  margin-bottom: 24px;
+}
+
+.portfolio-thumb-card {
+  position: relative;
+  border-radius: var(--bc-radius-md);
+  overflow: hidden;
+  border: 1px solid var(--bc-border);
+  aspect-ratio: 1;
+}
+
+.portfolio-thumb-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--bc-transition-base);
+}
+
+.portfolio-thumb-card:hover img {
+  transform: scale(1.1);
+}
+
+.thumb-info {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6px;
+  opacity: 0;
+  transition: opacity var(--bc-transition-fast);
+}
+
+.portfolio-thumb-card:hover .thumb-info {
+  opacity: 1;
+}
+
+.thumb-title {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.delete-thumb-btn {
+  align-self: flex-end;
+  background: rgba(239, 68, 68, 0.85);
+  color: white;
+  border: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  transition: background var(--bc-transition-fast);
+}
+
+.delete-thumb-btn:hover {
+  background: var(--bc-danger);
+}
+
+.empty-portfolio {
+  padding: 30px 10px;
+  grid-column: 1 / -1;
+  border: 1px dashed var(--bc-border);
+  border-radius: var(--bc-radius-md);
+  font-size: 0.9rem;
+}
+
+.portfolio-divider {
+  height: 1px;
+  background: var(--bc-border);
+  margin: 24px 0;
+}
+
+.add-portfolio-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.add-portfolio-form h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--bc-text-primary);
+  margin-bottom: 8px;
+}
+
+.image-preview {
+  margin-top: 10px;
+  border-radius: var(--bc-radius-md);
+  overflow: hidden;
+  border: 1px solid var(--bc-border);
+  max-height: 150px;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.portfolio-feedback {
+  padding: 10px 14px;
+  border-radius: var(--bc-radius-sm);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.portfolio-feedback.success {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--bc-success);
+}
+
+.portfolio-feedback.error {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--bc-danger);
+}
+
+.w-100 {
+  width: 100%;
+}
+
+@media (max-width: 992px) {
+  .edit-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

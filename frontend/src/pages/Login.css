@@ -1,0 +1,151 @@
+/* ── Auth Style ──────────────────────────────────────────────── */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8f9fa; /* Light neutral background */
+  color: #212529;
+  padding: 24px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-card {
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 12px;
+  padding: 40px 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.auth-title {
+  font-family: var(--bc-font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: #1a1d20;
+}
+
+.auth-subtitle {
+  font-size: 0.9rem;
+  color: #6c757d;
+  text-align: center;
+  margin-top: -10px;
+  margin-bottom: 8px;
+}
+
+.auth-error-banner {
+  background: #f8d7da;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #495057;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #212529;
+  outline: none;
+  transition: border-color 0.15s ease-in-out;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #6c3ce9;
+}
+
+/* Role Selector Toggle */
+.role-toggle-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.role-option {
+  flex: 1;
+  position: relative;
+}
+
+.role-option input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.role-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: #f8f9fa;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.role-description {
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: #6c757d;
+  margin-top: 4px;
+}
+
+.role-option input:checked + .role-label {
+  border-color: #6c3ce9;
+  background: rgba(108, 60, 233, 0.06);
+  color: #6c3ce9;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.auth-switch-text {
+  text-align: center;
+  font-size: 0.88rem;
+  color: #495057;
+  margin-top: 10px;
+}
+
+.auth-switch-text a {
+  font-weight: 600;
+  color: #6c3ce9;
+  text-decoration: none;
+}
+
+.auth-switch-text a:hover {
+  text-decoration: underline;
+}
